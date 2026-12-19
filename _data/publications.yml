@@ -1,184 +1,359 @@
+topics:
+  - id: vision
+    label: 3D/4D Vision
+  - id: surgical
+    label: Medical & Surgical AI
+  - id: robotics
+    label: Embodied AI & Robotics
+  - id: representation
+    label: Visual Representations
+
 main:
-  - title: "SurgTAP-3D: A Large-Scale Cross-Surgery Video Dataset with Contact-Aware 3D Motion Tracking"
-    authors:  <strong>Jiaxin Guo</strong>, Wenzhen Dong, Taoyu Wu, Haomin Kuang, Mengya Xu, Kejian Shi, Ziyi Wang, Tongfan Guan, Mingkai Jia, Yue Wang, Qi Dou, and Yun-Hui Liu.
-    conference_short: TRO
-    conference: Transactions on Robotics <strong>(TRO)</strong>, 2026.
-    image: ./assets/img/surgtap3d.png
-    page: https://wrld.github.io/surgtap-3d/
+  - title: "GeoRank: Geometry-Aware Low-Rank Compression for Efficient 3D Reconstruction"
+    abstract_summary: "GeoRank compresses feedforward 3D reconstruction models by factorizing their feature channels and allocating more capacity where it matters for geometry. Its compact features can also be cached for streaming reconstruction."
+    abstract_url: https://openreview.net/forum?id=5fhkI7DmvK
+    year: 2027
+    topics: [vision, representation]
+    featured: true
+    authors: <strong>Jiaxin Guo</strong>, Wenzhen Dong, Mingkai Jia, Wenzhao Zheng, Tongfan Guan, Runsong Zhu, Yue Wang, and Yun-Hui Liu.
+    conference_short: ICLR
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>
+    status: Accepted
+    title_link: https://openreview.net/forum?id=5fhkI7DmvK
+    image: ./assets/img/georank.png
 
-  - title: "SaLon3R: Structure-aware Long-term Generalizable 3D Reconstruction from Unposed Images"
-    authors: <strong>Jiaxin Guo</strong>, Tongfan Guan, Wenzhen Dong, Wenzhao Zheng, Wenting Wang, Yue Wang, Yeung Yam, and Yun-Hui Liu.
-    conference_short: IJCV
-    conference: International Journal of Computer Vision <strong>(IJCV)</strong>, 2026.
-    pdf: https://arxiv.org/abs/2510.15072
-    page: https://wrld.github.io/SaLon3R/
-    code: https://github.com/wrld/SaLon3R
-    image: ./assets/img/Salon3R_pipeline.png
-
-  - title: "EPS3D: End-to-End Feed-Forward 3D Panoptic Segmentation"
-    authors: Runsong Zhu, <strong>Jiaxin Guo</strong>, Xiaoyang Guo, Zhengzhe Liu, Ka-Hei Hui, Wei Yin, Kai Chen, Wei Chen, Weiqiang Ren, Yunhui Liu, Pheng-Ann Heng, Chi-Wing Fu
-    conference_short: ICML
-    conference: International Conference on Machine Learning <strong>(ICML)</strong>, 2026.
-    pdf: https://arxiv.org/pdf/2606.08980
-    code: https://github.com/Runsong123/EPS3D
-    image: ./assets/img/eps3d.png
-
-  - title: "RoSe-SLAM: Robust semantic-aware Gaussian splatting SLAM from dynamic monocular videos"
-    authors: Wenting Wang, <strong>Jiaxin Guo</strong>, Wenzhen Dong, Yunhui Liu, Charlie C.L. Wang, and Yeung Yam.
-    conference_short: IROS
-    conference: IEEE/RSJ International Conference on Intelligent Robots and Systems <strong>(IROS)</strong>, 2026.
-    image: ./assets/img/teaser_new.png
-
-  - title: "SurgSigma: A Spectrum of Large-Scale Multimodal Data and Foundation Models for Surgical Intelligence"
-    authors: Zhitao Zeng, Mengya Xu, Jian Jiang, Pengfei Guo, Yunqiu Xu, Zhu Zhuo, Chang Han Low, Yufan He, Dong Yang, Chenxi Lin, Yiming Gu, <strong>Jiaxin Guo</strong>, Yutong Ban, Daguang Xu, Qi Dou, Yueming Jin
-    conference_short: Arxiv
-    conference: Arxiv paper, 2026.
-    pdf: https://arxiv.org/pdf/2603.16822
-    page: https://surgsigma.github.io/
-    code: https://huggingface.co/datasets/SurgSigma/SurgSigma-DB
-    image: ./assets/img/surgsigma.png
-
-  - title: "BlurPoint: Efficient Motion Blur Aware\\Student-Teacher Local Feature Learning"
-    authors: Wenting Wang, Zhenjun Zhao, <strong>Jiaxin Guo</strong>, Yun-Hui Liu, Charlie C.L. Wang, and Yeung Yam.
-    conference_short: ICRA
-    conference: International Conference on Robotics and Automation <strong>(ICRA)</strong>, 2026.
-    # pdf: https://arxiv.org/pdf/2511.20565
-    # code: https://github.com/MKJia/DINO-Tok
-    image: ./assets/img/blurpoint.png
+  - title: "SkyColla: Online Collaborative 3D Reconstruction from Monocular UAV Streams"
+    abstract_summary: "SkyColla reconstructs a shared 3D scene online from monocular video streams collected by multiple UAVs. Its pipeline combines local reconstructions, finds matches between agents, and aligns their camera poses and scales."
+    year: 2027
+    topics: [vision, robotics]
+    authors: Taoyu Wu, Zhuoxiao Li, Qi Shao, Yiyi Miao, Zhihao Cao, Shuhao Zhai, <strong>Jiaxin Guo</strong>, Zhe Tang, Wenzong Ma, Lujia Wang, Baoru Huang, and Limin Yu.
+    conference_short: AAAI
+    conference: AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>
+    status: Accepted
+    # Figure source: https://qishao.cc/images/skycolla-pipeline.jpg
+    image: ./assets/img/publications/skycolla.webp
 
   - title: "DINO-Tok: Adapting DINO for Visual Tokenizers"
+    abstract_summary: "DINO-Tok combines early and late features from a frozen DINO encoder to preserve texture and semantic information. It supports continuous and discrete visual tokens, with a quantization method that focuses on the most informative feature dimensions."
+    abstract_url: https://arxiv.org/abs/2511.20565
+    year: 2027
+    topics: [representation]
     authors: Mingkai Jia, Mingxiao Li, Zhijian Shu, Anlin Zheng, Liaoyuan Fan, <strong>Jiaxin Guo</strong>, Tianxing Shi, Dongyue Lu, Zeming Li, Xiaoyang Guo, Xiaojuan Qi, Xiaoxiao Long, Qian Zhang, Ping Tan, Wei Yin.
     conference_short: WACV
-    conference: Winter Conference on Applications of Computer Vision <strong>(WACV)</strong>, 2027.
-    pdf: https://arxiv.org/pdf/2511.20565
+    conference: Winter Conference on Applications of Computer Vision <strong>(WACV)</strong>
+    status: Accepted
+    pdf: https://arxiv.org/abs/2511.20565
     code: https://github.com/MKJia/DINO-Tok
-    image: ./assets/img/DinoTok.png
+    image: ./assets/img/publications/dinotok.webp
+
+  - title: "SurgTAP-3D: A Large-Scale Cross-Surgery Video Dataset with Contact-Aware 3D Motion Tracking"
+    abstract_summary: "SurgTAP-3D provides a dataset and benchmark for tracking tissue and instruments in monocular surgical videos. It includes 520,000 frames and 1.4 million point trajectories, with an annotation pipeline that focuses on regions where instruments contact tissue."
+    abstract_url: https://arxiv.org/abs/2611.11697
+    year: 2026
+    topics: [vision, surgical]
+    featured: true
+    authors:  <strong>Jiaxin Guo</strong>, Wenzhen Dong, Taoyu Wu, Haomin Kuang, Mengya Xu, Kejian Shi, Ziyi Wang, Tongfan Guan, Mingkai Jia, Yue Wang, Qi Dou, and Yun-Hui Liu.
+    conference_short: T-RO
+    conference: IEEE Transactions on Robotics <strong>(T-RO)</strong>
+    image: ./assets/img/publications/surgtap3d.webp
+    page: https://wrld.github.io/surgtap-3d/
+    paper: https://doi.org/10.1109/TRO.2026.3760665
+    preprint: https://arxiv.org/abs/2611.11697
+
+  - title: "SaLon3R: Structure-Aware Long-Term Feedforward 3D Reconstruction from Unposed Images"
+    abstract_summary: "SaLon3R reconstructs long sequences of unposed images with 3D Gaussian splatting. It merges redundant per-pixel Gaussians into compact anchors and refines them across views to improve geometric consistency."
+    abstract_url: https://arxiv.org/abs/2510.15072
+    year: 2026
+    topics: [vision]
+    featured: true
+    authors: <strong>Jiaxin Guo</strong>, Tongfan Guan, Wenzhen Dong, Wenzhao Zheng, Wenting Wang, Yue Wang, Yeung Yam, and Yun-Hui Liu.
+    conference_short: IJCV
+    conference: International Journal of Computer Vision <strong>(IJCV)</strong>
+    paper: https://doi.org/10.1007/s11263-026-02965-2
+    preprint: https://arxiv.org/abs/2510.15072
+    page: https://wrld.github.io/SaLon3R/
+    code: https://github.com/wrld/SaLon3R
+    image: ./assets/img/publications/salon3r_pipeline.webp
+
+  - title: "EPS3D: End-to-End Feed-Forward 3D Panoptic Segmentation"
+    abstract_summary: "EPS3D predicts open-vocabulary semantic labels and object instances in 3D from multiview images. It trains the two predictions to inform each other so that instance boundaries and semantic labels agree across views."
+    abstract_url: https://arxiv.org/abs/2606.08980
+    year: 2026
+    topics: [vision]
+    authors: Runsong Zhu, <strong>Jiaxin Guo</strong>, Xiaoyang Guo, Zhengzhe Liu, Ka-Hei Hui, Wei Yin, Kai Chen, Wei Chen, Weiqiang Ren, Yunhui Liu, Pheng-Ann Heng, Chi-Wing Fu
+    conference_short: ICML
+    conference: International Conference on Machine Learning <strong>(ICML)</strong>
+    pdf: https://arxiv.org/pdf/2606.08980
+    code: https://github.com/Runsong123/EPS3D
+    image: ./assets/img/publications/eps3d.webp
+
+  - title: "RoSe-SLAM: Robust Semantic-Aware Gaussian Splatting SLAM from Dynamic Monocular Videos"
+    abstract_summary: "RoSe-SLAM tracks a monocular camera and reconstructs scenes with moving objects. It distills semantic features into a Gaussian scene representation and uses motion masks to distinguish dynamic objects from the static background."
+    abstract_url: https://arxiv.org/abs/2608.29003
+    year: 2026
+    topics: [vision, robotics]
+    authors: Wenting Wang, <strong>Jiaxin Guo</strong><sup>†</sup>, Wenzhen Dong, Yun-Hui Liu, Charlie C. L. Wang, and Yeung Yam<sup>†</sup>.
+    author_note: "† Co-corresponding authors"
+    conference_short: IROS
+    conference: IEEE/RSJ International Conference on Intelligent Robots and Systems <strong>(IROS)</strong>
+    pdf: https://arxiv.org/abs/2608.29003
+    image: ./assets/img/publications/teaser_new.webp
+
+  - title: "Deep Prior Learning for Embodied Perception"
+    abstract_summary: "VPGGT reconstructs 3D scenes from images with optional camera and depth priors. It learns to account for noisy camera poses, preserve reliable inputs, and recover a shared metric scale from the available observations."
+    abstract_url: https://arxiv.org/abs/2610.05531
+    year: 2026
+    topics: [vision, robotics, representation]
+    authors: Yimou Wu, <strong>Jiaxin Guo</strong>, Yun-hui Liu, and Zheng Li.
+    conference_short: arXiv
+    conference: arXiv
+    status: Preprint
+    pdf: https://arxiv.org/abs/2610.05531
+    code: https://github.com/yimouwu/vpggt
+    page: https://yimouwu.com/vpggt/
+    # Figure source: https://arxiv.org/html/2610.05531v1/pdf/VPGGT_overview.png
+    image: ./assets/img/publications/vpggt.webp
+
+  - title: "WALT: Learning World-Model-Aligned Latent Trajectories for Autonomous Driving"
+    abstract_summary: "WALT learns compact driving trajectory representations aligned with features from a frozen world model. This gives the planner access to motion-relevant scene information while leaving the world model fixed during training."
+    abstract_url: https://arxiv.org/abs/2609.30436
+    year: 2026
+    topics: [robotics]
+    authors: Mingkai Jia, <strong>Jiaxin Guo</strong>, Zhijian Shu, Jiawei Xu, Mingxiao Li, Jintao Cheng, Ping Tan, and Wei Yin.
+    conference_short: arXiv
+    conference: arXiv
+    status: Preprint
+    pdf: https://arxiv.org/abs/2609.30436
+    # Figure source: https://arxiv.org/html/2609.30436v1/teaser.png
+    image: ./assets/img/publications/walt.webp
+
+  - title: "SurgSigma: A Spectrum of Large-Scale Multimodal Data and Foundation Models for Surgical Intelligence"
+    abstract_summary: "SurgSigma brings surgical images and videos from multiple specialties into a common annotation scheme. The dataset and associated foundation models support tasks such as understanding surgical scenes and tracking the progress of a procedure."
+    abstract_url: https://arxiv.org/abs/2603.16822
+    year: 2026
+    topics: [surgical, representation]
+    authors: Zhitao Zeng, Mengya Xu, Jian Jiang, Pengfei Guo, Yunqiu Xu, Zhu Zhuo, Chang Han Low, Yufan He, Dong Yang, Chenxi Lin, Yiming Gu, <strong>Jiaxin Guo</strong>, Yutong Ban, Daguang Xu, Qi Dou, Yueming Jin
+    conference_short: arXiv
+    conference: arXiv
+    status: Preprint
+    pdf: https://arxiv.org/pdf/2603.16822
+    page: https://surgsigma.github.io/
+    data: https://huggingface.co/datasets/SurgSigma/SurgSigma-DB
+    image: ./assets/img/publications/surgsigma.webp
+
+  - title: "BlurPoint: Efficient Motion Blur Aware Student-Teacher Local Feature Learning"
+    abstract_summary: "BlurPoint uses teacher–student learning to train a lightweight local feature extractor for images affected by motion blur. It targets reliable image matching in settings where the camera or scene moves."
+    abstract_url: https://ieeexplore.ieee.org/document/11696554/
+    year: 2026
+    topics: [representation]
+    authors: Wenting Wang, Zhenjun Zhao, <strong>Jiaxin Guo</strong>, Yun-Hui Liu, Charlie C.L. Wang, and Yeung Yam.
+    conference_short: ICRA
+    conference: International Conference on Robotics and Automation <strong>(ICRA)</strong>
+    paper: https://ieeexplore.ieee.org/document/11696554/
+    image: ./assets/img/publications/blurpoint.webp
 
   - title: "DispViT: Direct Stereo Disparity Regression with a Single-Stream Vision Transformer"
+    abstract_summary: "DispViT adapts a single-stream vision transformer to predict stereo disparity from a pair of images. Joint processing lets the model use context from both views to estimate pixel correspondences."
+    abstract_url: https://openreview.net/forum?id=c21yqwf02V
+    year: 2026
+    topics: [vision]
     authors: Tongfan Guan, <strong>Jiaxin Guo</strong>, Tianyu Huang, Jinhu Dong, Chen Wang, and Yun-Hui Liu.
     conference_short: ICLR
-    conference:  International Conference on Learning Representations <strong>(ICLR)</strong>, 2026.
+    conference:  International Conference on Learning Representations <strong>(ICLR)</strong>
     pdf: https://openreview.net/pdf?id=c21yqwf02V
     code: https://github.com/aeolusguan/DispViT
-    image: ./assets/img/DispViT.png 
+    image: ./assets/img/publications/dispvit.webp
   
   - title: "EndoWave: Rational-Wavelet 4D Gaussian Splatting for Endoscopic Reconstruction"
+    abstract_summary: "EndoWave represents changing endoscopic scenes with 4D Gaussian splatting. Optical flow constrains geometry across frames, and wavelet supervision helps preserve detail at multiple scales."
+    abstract_url: https://arxiv.org/abs/2510.23087
+    year: 2025
+    topics: [vision, surgical]
     authors: Taoyu Wu, Yiyi Miao, <strong>Jiaxin Guo</strong>, Ziyan Chen, Sihang Zhao, Zhuoxiao Li, Zhe Tang, Baoru Huang, Limin Yu.
     conference_short: BIBM
-    conference: International Conference on Bioinformatics and Biomedicine <strong>(BIBM)</strong>, 2025.
+    conference: International Conference on Bioinformatics and Biomedicine <strong>(BIBM)</strong>
     pdf: https://arxiv.org/pdf/2510.23087
-    image: ./assets/img/endowave.png
+    image: ./assets/img/publications/endowave.webp
 
   - title: "A 3D Edge-Attention Denoising Diffusion Network for Prostate Segmentation in Puncture Biopsy"
+    abstract_summary: "This work segments the prostate in 3D ultrasound volumes for puncture biopsy. Its diffusion model incorporates edge attention to better delineate the gland where tissue boundaries are difficult to see."
+    abstract_url: https://ieeexplore.ieee.org/document/11193706/
+    year: 2025
+    topics: [surgical]
     authors: Haomin Kuang, <strong>Jiaxin Guo</strong>, Kai Xu, Yun-Hui Liu.
     conference_short: JBHI
-    conference: IEEE Journal of Biomedical and Health Informatics <strong>(JBHI)</strong>, 2025. 
-    pdf: https://ieeexplore.ieee.org/document/11193706/authors#authors
-    image: ./assets/img/prostate_method.png
+    conference: IEEE Journal of Biomedical and Health Informatics <strong>(JBHI)</strong>
+    pdf: https://ieeexplore.ieee.org/document/11193706/
+    image: ./assets/img/publications/prostate_method.webp
 
   - title: "BridgeDepth: Bridging Monocular and Stereo Reasoning with Latent Alignment"
+    abstract_summary: "BridgeDepth exchanges features between monocular and stereo depth estimation within a single model. The monocular branch provides contextual cues for ambiguous regions, while stereo correspondence provides geometric constraints."
+    abstract_url: https://arxiv.org/abs/2508.04611
+    year: 2025
+    topics: [vision, representation]
     authors: Tongfan Guan, <strong>Jiaxin Guo</strong>, Chen Wang, and Yun-Hui Liu.
     conference_short: ICCV
-    conference: International Conference on Computer Vision <strong>(ICCV)</strong>, 2025. (<span style="color:red">Highlight</span>)
-    pdf: http://arxiv.org/abs/2508.04611.pdf
+    conference: International Conference on Computer Vision <strong>(ICCV)</strong>
+    notes: Highlight
+    pdf: https://arxiv.org/abs/2508.04611
     code: https://github.com/aeolusguan/BridgeDepth
-    image: ./assets/img/Omnidepth.png
+    image: ./assets/img/publications/omnidepth.webp
 
   - title: "Endo3R: Unified Online Reconstruction from Dynamic Monocular Endoscopic Video"
+    abstract_summary: "Endo3R estimates depth, camera parameters, and aligned 3D points as monocular endoscopic video arrives. An uncertainty-aware memory uses recent frames to follow tissue motion and older frames to maintain consistency over time."
+    abstract_url: https://arxiv.org/abs/2504.03198
+    year: 2025
+    topics: [vision, surgical]
+    featured: true
     authors: <strong>Jiaxin Guo</strong>, Wenzhen Dong, Tianyu Huang, Hao Ding, Ziyi Wang, Haomin Kuang, Qi Dou, and Yun-Hui Liu.
     conference_short: MICCAI
-    conference: Medical Image Computing and Computer Assisted Intervention <strong>(MICCAI)</strong>, 2025. (<span style="color:red">Oral</span>)
+    conference: Medical Image Computing and Computer Assisted Intervention <strong>(MICCAI)</strong>
+    notes: "Early Accept & Oral, top 2.1%"
     pdf: http://arxiv.org/pdf/2504.03198.pdf
     code: https://github.com/wrld/Endo3R
     page: https://wrld.github.io/Endo3R/
-    image: ./assets/img/endo3r.png
+    image: ./assets/img/publications/endo3r.webp
   
   - title: "Design and Kinematics for the Cystoscope of a Transurethral Continuum Surgical Robotic System"
+    abstract_summary: "This work presents a continuum robotic cystoscope for transurethral procedures. It describes the mechanical design and models how actuation controls the position and orientation of the cystoscope tip."
+    abstract_url: https://ieeexplore.ieee.org/document/11247666/
+    year: 2025
+    topics: [surgical, robotics]
     authors: 	Haomin Kuang, <strong>Jiaxin Guo</strong>, Wei Chen, Kai Xu, Yun-Hui Liu.
     conference_short: IROS
-    conference: IEEE/RSJ International Conference on Intelligent Robots and Systems <strong>(IROS)</strong>, 2025.
-    image: ./assets/img/iros25_teaser.png
+    conference: IEEE/RSJ International Conference on Intelligent Robots and Systems <strong>(IROS)</strong>
+    paper: https://ieeexplore.ieee.org/document/11247666/
+    image: ./assets/img/publications/iros25_teaser.webp
   
   - title: "MGVQ: Could VQ-VAE Beat VAE? A Generalizable Tokenizer with Multi-group Quantization"
+    abstract_summary: "MGVQ divides an image representation into groups and quantizes them using separate codebooks. This preserves more information during tokenization, improving reconstruction on ImageNet and datasets outside the training distribution."
+    abstract_url: https://arxiv.org/abs/2507.07997
+    year: 2025
+    topics: [representation]
     authors: Mingkai Jia, Wei Yin, Xiaotao Hu, <strong>Jiaxin Guo</strong>, Xiaoyang Guo, Qian Zhang, Xiao-Xiao Long, Ping Tan.
-    conference_short: Arxiv
-    conference: Arxiv paper, 2025.
-    pdf: https://arxiv.org/abs/2507.07997.pdf
+    conference_short: arXiv
+    conference: arXiv
+    status: Preprint
+    pdf: https://arxiv.org/abs/2507.07997
     code: https://github.com/MKJia/MGVQ
-    image: ./assets/img/MGVQ.png
+    image: ./assets/img/publications/mgvq.webp
 
   - title: "MT-ViT: Multi-Task Video Transformer for Surgical Skill Assessment from Streaming Long-term Video"
+    abstract_summary: "MT-ViT uses a video transformer to assess surgical skills from long video streams. A shared model learns multiple task outputs from the temporal context of the procedure."
+    abstract_url: https://ieeexplore.ieee.org/document/10907318/
+    year: 2024
+    topics: [surgical]
     authors: <strong>Jiaxin Guo</strong>, Shaocong Han, and Yun-Hui Liu.
     conference_short: ROBIO
-    conference: IEEE International Conference on Robotics and Biomimetics <strong>(ROBIO)</strong>, 2024.
+    conference: IEEE International Conference on Robotics and Biomimetics <strong>(ROBIO)</strong>
     pdf: https://ieeexplore.ieee.org/abstract/document/10907318
-    image: ./assets/img/ROBIO.png
+    image: ./assets/img/publications/robio.webp
 
   - title: "UC-NeRF: Uncertainty-aware Conditional Neural Radiance Fields from Endoscopic Sparse Views"
+    abstract_summary: "UC-NeRF estimates uncertainty from sparse endoscopic views and uses it to condition a neural radiance field. This helps the model reconstruct appearance and geometry despite differences in illumination between views."
+    abstract_url: https://arxiv.org/abs/2409.02917
+    year: 2024
+    topics: [vision, surgical]
+    featured: true
     authors: <strong>Jiaxin Guo</strong>, Jiangliu Wang, Ruofeng Wei, Di Kang, Qi Dou, and Yun-Hui Liu.
     conference_short: TMI
-    conference: IEEE Transactions on Medical Imaging <strong>(TMI)</strong>, 2024.
+    conference: IEEE Transactions on Medical Imaging <strong>(TMI)</strong>
     pdf: http://arxiv.org/pdf/2409.02917.pdf
     code: https://github.com/wrld/uc-nerf
-    image: ./assets/img/teaser_ucnerf.png
+    image: ./assets/img/publications/teaser_ucnerf.webp
     
   - title: "Scale-aware monocular reconstruction via robot kinematics and visual data in neural radiance fields"
+    abstract_summary: "KV-EndoNeRF uses robot kinematics to estimate the metric scale of a scene seen through a monocular endoscope. It uses the scale to guide depth estimates and a neural radiance field, then fuses depth maps into a 3D tissue surface."
+    abstract_url: https://www.oaepublish.com/articles/ais.2024.12
+    year: 2024
+    topics: [vision, surgical, robotics]
     authors: Ruofeng Wei, <strong>Jiaxin Guo</strong>, Yiang Lu, Fangxun Zhong, Yunhui Liu, Dong Sun, Qi Dou.
     conference_short: AIS
-    conference: Artificial Intelligence Surgery <strong>(AIS)</strong>, 2024.
+    conference: Artificial Intelligence Surgery <strong>(AIS)</strong>
     pdf: https://www.oaepublish.com/articles/ais.2024.12
-    image: ./assets/img/scale_nerf.png
+    image: ./assets/img/publications/scale_nerf.webp
 
   - title: "Free-SurGS: SfM-Free 3D Gaussian Splatting for Surgical Scene Reconstruction"
+    abstract_summary: "Free-SurGS reconstructs surgical scenes with 3D Gaussian splatting by estimating camera poses jointly with the scene. It uses optical flow from nearby frames to guide pose estimation without a separate structure-from-motion initialization."
+    abstract_url: https://arxiv.org/abs/2407.02918
+    year: 2024
+    topics: [vision, surgical]
+    featured: true
     authors: <strong>Jiaxin Guo</strong>, Jiangliu Wang, Di Kang, Wenzhen Dong, Wenting Wang, and Yun-Hui Liu.
     conference_short: MICCAI
-    conference: Medical Image Computing and Computer Assisted Intervention <strong>(MICCAI)</strong>, 2024.
+    conference: Medical Image Computing and Computer Assisted Intervention <strong>(MICCAI)</strong>
     pdf: https://arxiv.org/pdf/2407.02918.pdf
     code: https://github.com/wrld/Free-SurGS
-    image: ./assets/img/teaser_gs.png
+    image: ./assets/img/publications/teaser_gs.webp
     
   - title: "Ada-Tracker: Soft Tissue Tracking via Inter-Frame and Adaptive-template Matching"
+    abstract_summary: "Ada-Tracker follows deforming soft tissue using optical flow between consecutive frames. It updates its tracking template when estimates are reliable to reduce drift as the tissue changes appearance."
+    abstract_url: https://arxiv.org/abs/2403.06479
+    year: 2024
+    topics: [vision, surgical]
+    featured: true
     authors: <strong>Jiaxin Guo</strong>, Jiangliu Wang, Zhaoshuo Li, Tongyu Jia, Qi Dou, and Yun-Hui Liu.
     conference_short: ICRA
-    conference: International Conference on Robotics and Automation <strong>(ICRA)</strong>, 2024.
+    conference: International Conference on Robotics and Automation <strong>(ICRA)</strong>
     pdf: https://arxiv.org/pdf/2403.06479.pdf
     code: https://github.com/wrld/Ada-Tracker.git
-    image: ./assets/img/adatracker_teaser.png
+    image: ./assets/img/publications/adatracker_teaser.webp
 
   - title: A visual navigation perspective for category-level object pose estimation
+    abstract_summary: "This work estimates an object's pose from one image by refining a rendered hypothesis to match the input. It compares gradient descent, reinforcement learning, and imitation learning as strategies for choosing the next pose update."
+    abstract_url: https://arxiv.org/abs/2203.13572
+    year: 2022
+    topics: [vision, robotics]
+    featured: true
     authors: <strong>Jiaxin Guo</strong>, Fangxun Zhong, Rong Xiong, Yun-Hui Liu, Yue Wang, and Yiyi Liao.
     conference_short: ECCV
-    conference: European Conference on Computer Vision <strong>(ECCV)</strong>, 2022.
+    conference: European Conference on Computer Vision <strong>(ECCV)</strong>
     pdf: https://arxiv.org/pdf/2203.13572.pdf
     code: https://github.com/wrld/visual_navigation_pose_estimation.git
-    image: ./assets/img/pose_nav.png
+    image: ./assets/img/publications/pose_nav.webp
 
   - title: "PREGAN: Pose randomization and estimation for weakly paired image style translation"
+    abstract_summary: "PREGAN translates image style using training pairs that are only roughly aligned. It combines randomized pose changes with pose estimation during training to separate differences in viewpoint from differences in appearance."
+    abstract_url: https://arxiv.org/abs/2011.00301
+    year: 2021
+    topics: [representation]
     authors: Zexi Chen, <strong>Jiaxin Guo</strong>, Xuecheng Xu, Yue Wang, Rong Xiong.
     conference_short: RA-L
-    conference: IEEE Robotics and Automation Letters <strong>(RA-L)</strong>, 2021.
+    conference: IEEE Robotics and Automation Letters <strong>(RA-L)</strong>
     pdf: https://arxiv.org/pdf/2011.00301.pdf
     code: https://github.com/wrld/PRoGAN.git
-    image: ./assets/img/teaser_pregan.png
+    image: ./assets/img/publications/teaser_pregan.webp
 
   - title: Fast and robust bin-picking system for densely piled industrial objects
+    abstract_summary: "This bin-picking system segments and registers point clouds to identify objects in dense piles. It ranks grasp candidates by collision risk and how a grasp could affect the stability of the object and the pile."
+    abstract_url: https://arxiv.org/abs/2012.00316
+    year: 2020
+    topics: [robotics]
     authors: <strong>Jiaxin Guo</strong>, Lian Fu, Mingkai Jia, Kaijun Wang, Shan Liu.
     conference_short: CAC
-    conference: Chinese Automation Congress <strong>(CAC)</strong>, 2020.
+    conference: Chinese Automation Congress <strong>(CAC)</strong>
     pdf: https://arxiv.org/pdf/2012.00316.pdf
     code: https://github.com/ZJUBinPicking/ZJUBinPicking.git
-    image: ./assets/img/teaser_cac.png
+    image: ./assets/img/publications/teaser_cac.webp
 
   - title: 3D point-to-keypoint voting network for 6D pose estimation
+    abstract_summary: "This method estimates 6D object pose from RGB-D images by letting individual 3D points vote for object keypoints. It uses robust voting and least-squares fitting to recover the pose in cluttered or partially occluded views."
+    abstract_url: https://arxiv.org/abs/2012.11938
+    year: 2020
+    topics: [vision, robotics]
     authors: Weitong Hua, <strong>Jiaxin Guo</strong>, Yue Wang, Rong Xiong.
     conference_short: ICARCV
-    conference: International Conference on Control, Automation, Robotics and Vision <strong>(ICARCV)</strong>, 2020.
+    conference: International Conference on Control, Automation, Robotics and Vision <strong>(ICARCV)</strong>
     pdf: https://arxiv.org/pdf/2012.11938.pdf
-    image: ./assets/img/teaser_icarcv.png
+    image: ./assets/img/publications/teaser_icarcv.webp
 
   - title: Collaborative localization of aerial and ground mobile robots through orthomosaic map
+    abstract_summary: "This work localizes a ground robot by matching its local map to a drone-generated orthomosaic. The approach combines normalized map matching with a particle filter so the aerial and ground systems can operate independently."
+    abstract_url: https://arxiv.org/abs/2007.11233
+    year: 2020
+    topics: [vision, robotics]
     authors: Xuecheng Xu*, Zexi Chen*, <strong>Jiaxin Guo*</strong>, Yue Wang, Yunkai Wang, Rong Xiong.
     conference_short: RCAR
-    conference: IEEE International Conference on Real-time Computing and Robotics <strong>(RCAR)</strong>, 2020.
+    conference: IEEE International Conference on Real-time Computing and Robotics <strong>(RCAR)</strong>
     pdf: https://arxiv.org/pdf/2007.11233.pdf
-    image: ./assets/img/teaser_rcar.png
+    image: ./assets/img/publications/teaser_rcar.webp

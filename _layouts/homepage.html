@@ -34,6 +34,9 @@
     <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
     {% endif %}
 
+    <link rel="stylesheet" href="{{ '/assets/css/publication-filters.css' | relative_url }}">
+    <script defer src="{{ '/assets/js/publication-filters.js' | relative_url }}"></script>
+
   </head>
   <body>
     <div class="wrapper">
@@ -52,6 +55,12 @@
         {% if site.affiliation %}
         <a href="{{ site.affiliation_link }}" rel="noopener"><autocolor>{{ site.affiliation }}</autocolor></a>
         <br>
+        {% endif %}
+        {% if site.visiting_position and site.visiting_affiliation %}
+        <p style="margin: 0.55rem 0;">
+          <span style="font-size:1.10rem;">{{ site.visiting_position | escape }}</span><br>
+          <a href="{{ site.visiting_affiliation_link | escape }}"><autocolor>{{ site.visiting_affiliation | escape }}</autocolor></a>
+        </p>
         {% endif %}
         {% if site.email %}
         <email>{{ site.email }}</email>
