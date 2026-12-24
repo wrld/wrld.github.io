@@ -99,6 +99,19 @@ main:
     pdf: https://arxiv.org/abs/2608.29003
     image: ./assets/img/publications/teaser_new.webp
 
+  - title: "EndoChrono: Time-Anchored Gaussians for Sequential 4D Reconstruction From Endoscopic Video"
+    abstract_summary: "EndoChrono reconstructs deforming tissue and estimates endoscope motion from color and depth video without known camera poses. It anchors each Gaussian to the time it was created, preserving earlier tissue states as new frames arrive and separating local motion and lighting changes from shared deformation."
+    abstract_url: https://arxiv.org/abs/2612.29123
+    year: 2026
+    topics: [vision, surgical]
+    authors: Taoyu Wu, Yiyi Miao, <strong>Jiaxin Guo</strong>, Haoang Li, Limin Yu, Daniel S. Elson, Danail Stoyanov, and Baoru Huang.
+    conference_short: arXiv
+    conference: arXiv
+    status: Preprint
+    pdf: https://arxiv.org/abs/2612.29123
+    # Figure source: https://arxiv.org/html/2612.29123v1/fig_teaser.png
+    image: ./assets/img/publications/endochrono.webp
+
   - title: "Deep Prior Learning for Embodied Perception"
     abstract_summary: "VPGGT reconstructs 3D scenes from images with optional camera and depth priors. It learns to account for noisy camera poses, preserve reliable inputs, and recover a shared metric scale from the available observations."
     abstract_url: https://arxiv.org/abs/2610.05531
