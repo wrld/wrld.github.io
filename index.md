@@ -6,7 +6,7 @@ title: Jiaxin Guo's Homepage
 ## About Me
 
 Hi there. I am a postdoctoral researcher at the [CUHK T Stone Robotics Institute (CURI)](https://www.youtube.com/watch?v=x-68b5cEvIE) at [The Chinese University of Hong Kong (CUHK)](https://cuhk.edu.hk/chinese/index.html), working with [Prof. Qi Dou](https://www.cse.cuhk.edu.hk/~qdou/) and [Prof. Yun-Hui Liu](https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/).
-Since November 2026, I have also been a **visiting postdoc** at the [Hawkes Institute, University College London (UCL)]({{ site.visiting_affiliation_link }}). I work with [Prof. Francisco Vasconcelos](https://scholar.google.com/citations?user=hCMO0ycAAAAJ) and [Prof. Danail Stoyanov](https://scholar.google.com/citations?user=pGfEK6UAAAAJ) on 3D/4D surgical scene understanding, dynamic reconstruction, and world models for autonomous surgery.
+Since November 2026, I have also been a visiting postdoc at the [Hawkes Institute, University College London (UCL)]({{ site.visiting_affiliation_link }}). I work with [Prof. Francisco Vasconcelos](https://scholar.google.com/citations?user=hCMO0ycAAAAJ) and [Prof. Danail Stoyanov](https://scholar.google.com/citations?user=pGfEK6UAAAAJ) on 3D/4D surgical scene understanding, dynamic reconstruction, and world models for autonomous surgery.
 
 I obtained my Ph.D. (Aug. 2021 - Sep. 2025) in Mechanical and Automation Engineering from [CUHK](https://cuhk.edu.hk/chinese/index.html) (supervisor: [Prof. Yun-hui Liu](https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/)) and obtained my B.Eng (Sep. 2017 - Jun. 2021) in Control Science and Engineering and Mechanical and Electronic Engineering from [Zhejiang University (ZJU)](https://www.zju.edu.cn/) with an honor degree at [Chu Kochen College](http://ckc.zju.edu.cn/ckcen/). I was advised by [Prof. Yue Wang](https://ywang-zju.github.io/), [Prof. Yiyi Liao](https://yiyiliao.github.io/) and [Prof. Rong Xiong](https://person.zju.edu.cn/0097062) for my undergraduate research.
 
@@ -22,10 +22,10 @@ I am open to research collaborations. If our interests overlap, feel free to [ge
 
 <div class="news-scroll" role="region" aria-labelledby="news" tabindex="0" markdown="1">
 
-- **[12/2026]** [GeoRank](https://openreview.net/forum?id=5fhkI7DmvK) was accepted to **ICLR 2027**.
-- **[12/2026]** SkyColla was accepted to **AAAI 2027**.
+- **[12/2026]** [GeoRank](https://openreview.net/forum?id=5fhkI7DmvK) was accepted to ICLR 2027.
+- **[12/2026]** SkyColla was accepted to AAAI 2027.
 - **[11/2026]** I joined the [UCL Hawkes Institute]({{ site.visiting_affiliation_link }}) as a visiting postdoc.
-- **[10/2026]** [DINO-Tok](https://arxiv.org/abs/2511.20565) was accepted to **WACV 2027**.
+- **[10/2026]** [DINO-Tok](https://arxiv.org/abs/2511.20565) was accepted to WACV 2027.
 - **[10/2026]** [SurgTAP-3D](https://wrld.github.io/surgtap-3d/) was accepted to T-RO 2026.
 - **[07/2026]** [SaLon3R](https://doi.org/10.1007/s11263-026-02965-2) was accepted to IJCV 2026.
 - **[06/2026]** [RoSe-SLAM](https://arxiv.org/abs/2608.29003) was accepted to IROS 2026.
