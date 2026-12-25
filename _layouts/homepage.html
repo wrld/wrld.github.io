@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="{{ site.lang | default: "en-US" }}">
   <head>
-    <title>{{ site.title }} | {{site.affiliation}}</title>
+    <title>{{ site.title }}{% if site.chinese_name %} {{ site.chinese_name | escape }}{% endif %} | {{ site.affiliation }}</title>
 
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -36,6 +36,10 @@
 
     <link rel="stylesheet" href="{{ '/assets/css/publication-filters.css' | relative_url }}">
     <script defer src="{{ '/assets/js/publication-filters.js' | relative_url }}"></script>
+    {% if site.chinese_name %}
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600&amp;text={{ site.chinese_name | url_encode }}&amp;display=swap">
+    <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
+    {% endif %}
 
   </head>
   <body>
@@ -46,7 +50,12 @@
         <a class="image avatar"><img src="{{ site.avatar }}" alt="avatar" /></a>
         {% endif %}
 
-        <h1>{{ site.title }}</h1>
+        <h1 class="profile-name">
+          {{ site.title | escape }}
+          {% if site.chinese_name %}
+          <span class="profile-name-chinese" lang="zh-Hans">{{ site.chinese_name | escape }}</span>
+          {% endif %}
+        </h1>
 
         {% if site.position %}
         <position style="font-size:1.10rem;">{{ site.position }}</position>

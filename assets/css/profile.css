@@ -1,0 +1,8 @@
+.profile-name-chinese {
+  display: block;
+  margin-top: 0.32rem;
+  padding-inline-start: 0.1em;
+  font: 600 1.25rem/1.4 "Noto Serif SC", "Songti SC", "SimSun", serif;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}

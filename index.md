@@ -5,14 +5,16 @@ title: Jiaxin Guo's Homepage
 
 ## About Me
 
-Hi there. I am a postdoctoral researcher in [CUHK T Stone Robotics Institute (CURI)](https://www.youtube.com/watch?v=x-68b5cEvIE) from [the Chinese University of Hong Kong (CUHK)](https://cuhk.edu.hk/chinese/index.html), supervised by [Prof. Yun-hui Liu](https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/). I also have tight collaboration with [Prof. Qi Dou](https://www.cse.cuhk.edu.hk/~qdou/).
-Since November 2026, I have also been a **visiting postdoc** at the [Hawkes Institute, University College London (UCL)]({{ site.visiting_affiliation_link }}). I work with [Prof. Francisco Vasconcelos](https://scholar.google.com/citations?user=hCMO0ycAAAAJ) and [Prof. Danail Stoyanov](https://scholar.google.com/citations?user=pGfEK6UAAAAJ) on 3D/4D surgical scene understanding, dynamic reconstruction, and world models for robotic learning and autonomous surgery.
+Hi there. I am a postdoctoral researcher at the [CUHK T Stone Robotics Institute (CURI)](https://www.youtube.com/watch?v=x-68b5cEvIE) at [The Chinese University of Hong Kong (CUHK)](https://cuhk.edu.hk/chinese/index.html), working with [Prof. Qi Dou](https://www.cse.cuhk.edu.hk/~qdou/) and [Prof. Yun-Hui Liu](https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/).
+Since November 2026, I have also been a **visiting postdoc** at the [Hawkes Institute, University College London (UCL)]({{ site.visiting_affiliation_link }}). I work with [Prof. Francisco Vasconcelos](https://scholar.google.com/citations?user=hCMO0ycAAAAJ) and [Prof. Danail Stoyanov](https://scholar.google.com/citations?user=pGfEK6UAAAAJ) on 3D/4D surgical scene understanding, dynamic reconstruction, and world models for autonomous surgery.
 
 I obtained my Ph.D. (Aug. 2021 - Sep. 2025) in Mechanical and Automation Engineering from [CUHK](https://cuhk.edu.hk/chinese/index.html) (supervisor: [Prof. Yun-hui Liu](https://www4.mae.cuhk.edu.hk/peoples/liu-yun-hui/)) and obtained my B.Eng (Sep. 2017 - Jun. 2021) in Control Science and Engineering and Mechanical and Electronic Engineering from [Zhejiang University (ZJU)](https://www.zju.edu.cn/) with an honor degree at [Chu Kochen College](http://ckc.zju.edu.cn/ckcen/). I was advised by [Prof. Yue Wang](https://ywang-zju.github.io/), [Prof. Yiyi Liao](https://yiyiliao.github.io/) and [Prof. Rong Xiong](https://person.zju.edu.cn/0097062) for my undergraduate research.
 
 ## Research Interests
 
-I develop geometry-grounded visual intelligence, with a focus on accurate 3D/4D scene reconstruction, dynamic interaction understanding, and efficient foundation models. My research connects fundamental computer vision and robot perception with the long-term goal of enabling robots to predict and act in complex, dynamic environments.
+- **Medical AI and Surgical Robotics** — Surgical scene understanding, image-guided intervention, and surgical autonomy.
+- **Spatial Intelligence** — Generalizable 3D/4D reconstruction, dynamic scene modeling, and efficient foundation models.
+- **Embodied Intelligence** — Geometry-grounded world models, motion forecasting, and robot learning.
 
 I am open to research collaborations. If our interests overlap, feel free to [get in touch](mailto:{{ site.email }}).
 
